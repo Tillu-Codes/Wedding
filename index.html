@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarav &amp; Diya · A Royal Wedding Invitation</title>
+<meta name="description" content="Together with their families, Aarav & Diya request the pleasure of your company at their royal wedding celebration — 12 December 2026, Jaipur, Rajasthan.">
+<meta name="theme-color" content="#1a060b">
+<meta property="og:title" content="Aarav & Diya · A Royal Wedding Invitation">
+<meta property="og:description" content="12 December 2026 · Jaipur, Rajasthan">
+<meta property="og:image" content="images/hero-palace.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#10087;</text></svg>">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero-palace.jpg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ══════════════════ SVG DEFS ══════════════════ -->
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <symbol id="orn" viewBox="0 0 240 24">
+      <path d="M0 12 H74" stroke="currentColor" stroke-width="1"/>
+      <path d="M78 12 c4 -6 10 -6 12 0 c-2 6 -8 6 -12 0 z" fill="currentColor"/>
+      <path d="M120 3 l7 9 l-7 9 l-7 -9 z" fill="currentColor"/>
+      <circle cx="104" cy="12" r="2" fill="currentColor"/>
+      <circle cx="136" cy="12" r="2" fill="currentColor"/>
+      <path d="M162 12 c-4 -6 -10 -6 -12 0 c2 6 8 6 12 0 z" fill="currentColor"/>
+      <path d="M240 12 H166" stroke="currentColor" stroke-width="1"/>
+    </symbol>
+    <symbol id="petal" viewBox="0 0 24 24">
+      <path d="M12 2 C17 7 19 12 12 22 C5 12 7 7 12 2 z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ══════════════════ PRELOADER ══════════════════ -->
+<div id="preloader" aria-hidden="true">
+  <div class="mandala">
+    <span class="ring ring-1"></span>
+    <span class="ring ring-2"></span>
+    <span class="ring ring-3"></span>
+    <span class="mandala-core">&#10087;</span>
+  </div>
+  <p class="pre-names">Aarav <em>&amp;</em> Diya</p>
+  <p class="pre-count"><span id="preNum">0</span><i>%</i></p>
+</div>
+
+<!-- ══════════════════ CURSOR ══════════════════ -->
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<!-- ══════════════════ SCROLL PROGRESS ══════════════════ -->
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<!-- ══════════════════ NAV ══════════════════ -->
+<header class="nav" id="nav">
+  <a class="nav-mono" href="#hero" aria-label="Aarav and Diya — home">A<span>&amp;</span>D</a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#invitation">Invitation</a>
+    <a href="#couple">The Couple</a>
+    <a href="#story">Our Story</a>
+    <a href="#events">Celebrations</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#venue">Venue</a>
+    <a href="#rsvp" class="nav-cta">RSVP</a>
+  </nav>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#invitation">Invitation</a>
+    <a href="#couple">The Couple</a>
+    <a href="#story">Our Story</a>
+    <a href="#events">Celebrations</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#venue">Venue</a>
+    <a href="#rsvp">RSVP</a>
+  </nav>
+</div>
+
+<main>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" data-parallax="0.25">
+    <img src="images/hero-palace.jpg" alt="Illuminated royal palace at dusk" fetchpriority="high">
+  </div>
+  <div class="hero-veil"></div>
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+  <div class="hero-frame" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="hero-kicker" data-hero>Together with their families</p>
+    <h1 class="hero-names">
+      <span class="hn" data-hero>Aarav</span>
+      <span class="amp" data-hero>&amp;</span>
+      <span class="hn" data-hero>Diya</span>
+    </h1>
+    <div class="hero-rule" data-hero><svg viewBox="0 0 240 24" width="240" height="24"><use href="#orn"/></svg></div>
+    <p class="hero-date" data-hero>12 <b>&middot;</b> 12 <b>&middot;</b> 2026</p>
+    <p class="hero-place" data-hero>The Royal Courtyard &mdash; Jaipur, Rajasthan</p>
+    <div class="hero-actions" data-hero>
+      <a class="btn-gold" href="#rsvp"><span>RSVP Now</span></a>
+      <a class="btn-ghost" href="#invitation"><span>Read the Invitation</span></a>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#countdown" aria-label="Scroll down">
+    <span>Scroll</span><i></i>
+  </a>
+</section>
+
+<!-- ══════════════════ COUNTDOWN ══════════════════ -->
+<section class="countdown" id="countdown">
+  <div class="cd-bg" data-parallax="0.15"><img src="images/diya.jpg" alt="" loading="lazy"></div>
+  <div class="cd-veil"></div>
+  <div class="inner" data-reveal>
+    <p class="kicker">The countdown begins</p>
+    <h2 class="sect-title">Save the Date</h2>
+    <svg class="orn" viewBox="0 0 240 24" width="220" height="24" aria-hidden="true"><use href="#orn"/></svg>
+    <div class="cd-grid" role="timer" aria-live="off">
+      <div class="cd-cell"><b id="cdD">00</b><span>Days</span></div>
+      <div class="cd-cell"><b id="cdH">00</b><span>Hours</span></div>
+      <div class="cd-cell"><b id="cdM">00</b><span>Minutes</span></div>
+      <div class="cd-cell"><b id="cdS">00</b><span>Seconds</span></div>
+    </div>
+    <p class="cd-note">Saturday, the twelfth of December, two thousand twenty-six &mdash; six o&rsquo;clock in the evening</p>
+  </div>
+</section>
+
+<!-- ══════════════════ INVITATION / ENVELOPE ══════════════════ -->
+<section class="invitation" id="invitation">
+  <div class="inv-side" data-parallax="0.2">
+    <img src="images/arches.jpg" alt="Ornate palace archway" loading="lazy">
+  </div>
+  <div class="inv-main">
+    <p class="kicker" data-reveal>The Invitation</p>
+    <h2 class="sect-title light" data-reveal>With Joy in Our Hearts</h2>
+    <svg class="orn" viewBox="0 0 240 24" width="220" height="24" aria-hidden="true" data-reveal><use href="#orn"/></svg>
+
+    <div class="envelope" id="envelope" data-reveal>
+      <button class="seal" id="sealBtn" aria-label="Open the invitation">
+        <span class="seal-ring">Open &middot; the &middot; Invitation &middot; </span>
+        <span class="seal-core">A<span>&amp;</span>D</span>
+      </button>
+      <div class="env-body">
+        <div class="env-flap" aria-hidden="true"></div>
+        <div class="env-card">
+          <p class="env-lead">Mr. &amp; Mrs. Rajesh Sharma<br><i>request the honour of your presence</i></p>
+          <p class="env-mid">at the wedding of their daughter</p>
+          <p class="env-name script">Diya</p>
+          <p class="env-amp script">&amp;</p>
+          <p class="env-name script">Aarav</p>
+          <p class="env-mid">son of Mr. &amp; Mrs. Vikram Malhotra</p>
+          <div class="env-rule"><svg viewBox="0 0 240 24" width="180" height="24"><use href="#orn"/></svg></div>
+          <p class="env-when">Saturday &middot; 12 December 2026 &middot; 6:00 PM<br>The Royal Courtyard, Jaipur</p>
+          <p class="env-dress">Black tie &amp; traditional elegance</p>
+        </div>
+      </div>
+      <p class="env-hint" id="envHint">Tap the seal to unseal</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ COUPLE ══════════════════ -->
+<section class="couple" id="couple">
+  <div class="inner">
+    <p class="kicker" data-reveal>Two souls, one promise</p>
+    <h2 class="sect-title" data-reveal>Meet the Couple</h2>
+    <svg class="orn" viewBox="0 0 240 24" width="220" height="24" aria-hidden="true" data-reveal><use href="#orn"/></svg>
+
+    <div class="cp-grid">
+      <article class="cp-card" data-reveal>
+        <div class="cp-frame">
+          <span class="cp-arch" aria-hidden="true"></span>
+          <img src="images/bride.jpg" alt="Diya, the bride" loading="lazy">
+        </div>
+        <span class="cp-role script">The Bride</span>
+        <h3 class="script">Diya</h3>
+        <p class="cp-line">Daughter of Mr. &amp; Mrs. Rajesh Sharma</p>
+        <p class="cp-bio">Architect by day, dancer by heart. She collects old books, sings off-key with great confidence, and believes every good story begins with chai.</p>
+      </article>
+
+      <div class="cp-amp" aria-hidden="true" data-reveal><span class="script">&amp;</span></div>
+
+      <article class="cp-card" data-reveal>
+        <div class="cp-frame">
+          <span class="cp-arch" aria-hidden="true"></span>
+          <img src="images/groom.jpg" alt="Aarav, the groom" loading="lazy">
+        </div>
+        <span class="cp-role script">The Groom</span>
+        <h3 class="script">Aarav</h3>
+        <p class="cp-line">Son of Mr. &amp; Mrs. Vikram Malhotra</p>
+        <p class="cp-bio">Engineer, amateur chef, and hopeless romantic. He makes the world&rsquo;s best dal makhani and has been practising his dance moves since March.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ STORY ══════════════════ -->
+<section class="story" id="story">
+  <div class="inner">
+    <p class="kicker" data-reveal>How it began</p>
+    <h2 class="sect-title" data-reveal>Our Story</h2>
+    <svg class="orn" viewBox="0 0 240 24" width="220" height="24" aria-hidden="true" data-reveal><use href="#orn"/></svg>
+
+    <div class="timeline">
+      <article class="tl-item">
+        <div class="tl-img" data-reveal><img src="images/story-1.jpg" alt="Aarav and Diya's first meeting" loading="lazy"></div>
+        <div class="tl-text" data-reveal>
+          <span class="tl-year script">2019</span>
+          <h3>The First Glance</h3>
+          <p>A monsoon evening in Jaipur, a shared table at a friend&rsquo;s, and a conversation that refused to end. Somewhere between the second cup of chai and the last song of the night, we simply knew.</p>
+        </div>
+      </article>
+      <article class="tl-item rev">
+        <div class="tl-img" data-reveal><img src="images/story-2.jpg" alt="Aarav and Diya together" loading="lazy"></div>
+        <div class="tl-text" data-reveal>
+          <span class="tl-year script">2023</span>
+          <h3>A Thousand Miles, One Heart</h3>
+          <p>Two cities, endless flights, and calls that stretched till dawn. Distance only taught us how wide a heart can grow &mdash; and how certain we had become of each other.</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <div class="tl-img" data-reveal><img src="images/couple.jpg" alt="The proposal" loading="lazy"></div>
+        <div class="tl-text" data-reveal>
+          <span class="tl-year script">2025</span>
+          <h3>The Yes</h3>
+          <p>On a quiet terrace lit by a hundred diyas, with the city humming below, one question was asked &mdash; and answered before it was even finished. Our forever had its date.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ EVENTS ══════════════════ -->
+<section class="events" id="events">
+  <div class="inner">
+    <p class="kicker" data-reveal>Five days of celebration</p>
+    <h2 class="sect-title light" data-reveal>The Celebrations</h2>
+    <svg class="orn" viewBox="0 0 240 24" width="220" height="24" aria-hidden="true" data-reveal><use href="#orn"/></svg>
+
+    <div class="ev-grid">
+      <article class="ev-card" data-tilt data-reveal>
+        <div class="ev-img"><img src="images/mehendi.jpg" alt="Mehendi ceremony" loading="lazy"></div>
+        <div class="ev-body">
+          <span class="ev-no">01</span>
+          <h3 class="script">Mehendi</h3>
+          <p class="ev-date">10 December &middot; 4:00 PM</p>
+          <p class="ev-place">The Garden Courtyard</p>
+          <p class="ev-dress">Jewel tones &amp; florals</p>
+        </div>
+      </article>
+      <article class="ev-card" data-tilt data-reveal>
+        <div class="ev-img"><img src="images/haldi.jpg" alt="Haldi ceremony" loading="lazy"></div>
+        <div class="ev-body">
+          <span class="ev-no">02</span>
+          <h3 class="script">Haldi</h3>
+          <p class="ev-date">11 December &middot; 10:00 AM</p>
+          <p class="ev-place">The Fountain Lawn</p>
+          <p class="ev-dress">Sunshine yellow</p>
+        </div>
+      </article>
+      <article class="ev-card" data-tilt data-reveal>
+        <div class="ev-img"><img src="images/sangeet.jpg" alt="Sangeet night" loading="lazy"></div>
+        <div class="ev-body">
+          <span class="ev-no">03</span>
+          <h3 class="script">Sangeet</h3>
+          <p class="ev-date">11 December &middot; 7:00 PM</p>
+          <p class="ev-place">The Durbar Hall</p>
+          <p class="ev-dress">Shimmer &amp; sparkle</p>
+        </div>
+      </article>
+      <article class="ev-card" data-tilt data-reveal>
+        <div class="ev-img"><img src="images/venue.jpg" alt="Wedding mandap" loading="lazy"></div>
+        <div class="ev-body">
+          <span class="ev-no">04</span>
+          <h3 class="script">Baraat &amp; Wedding</h3>
+          <p class="ev-date">12 December &middot; 6:00 PM</p>
+          <p class="ev-place">The Grand Mandap</p>
+          <p class="ev-dress">Traditional elegance</p>
+        </div>
+      </article>
+      <article class="ev-card wide" data-tilt data-reveal>
+        <div class="ev-img"><img src="images/reception.jpg" alt="Reception dinner" loading="lazy"></div>
+        <div class="ev-body">
+          <span class="ev-no">05</span>
+          <h3 class="script">Reception</h3>
+          <p class="ev-date">13 December &middot; 8:00 PM</p>
+          <p class="ev-place">The Terrace Ballroom</p>
+          <p class="ev-dress">Formal / Black tie</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ GALLERY ══════════════════ -->
+<section class="gallery" id="gallery">
+  <div class="inner">
+    <p class="kicker" data-reveal>Moments &amp; memories</p>
+    <h2 class="sect-title" data-reveal>The Gallery</h2>
+    <svg class="orn" viewBox="0 0 240 24" width="220" height="24" aria-hidden="true" data-reveal><use href="#orn"/></svg>
+
+    <div class="gal-grid" data-reveal>
+      <figure class="gal-item tall" data-cap="The Baraat — a procession of joy"><img src="images/baraat.jpg" alt="Groom arriving on a decorated carriage" loading="lazy"></figure>
+      <figure class="gal-item" data-cap="Sangeet — where the night came alive"><img src="images/dance.jpg" alt="Dancers performing at the sangeet" loading="lazy"></figure>
+      <figure class="gal-item" data-cap="Every golden detail"><img src="images/details.jpg" alt="Wedding jewellery flat lay" loading="lazy"></figure>
+      <figure class="gal-item" data-cap="A thousand little lights"><img src="images/diya.jpg" alt="Lit diyas on a rangoli" loading="lazy"></figure>
+      <figure class="gal-item" data-cap="Within these ancient walls"><img src="images/arches.jpg" alt="Palace archway" loading="lazy"></figure>
+      <figure class="gal-item tall" data-cap="Hand in hand, always"><img src="images/story-2.jpg" alt="The couple together" loading="lazy"></figure>
+      <figure class="gal-item" data-cap="Under the palace sky"><img src="images/hero-palace.jpg" alt="Palace at dusk" loading="lazy"></figure>
+      <figure class="gal-item" data-cap="The celebration of a lifetime"><img src="images/reception.jpg" alt="Reception hall" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ VENUE ══════════════════ -->
+<section class="venue" id="venue">
+  <div class="venue-bg" data-parallax="0.2"><img src="images/venue.jpg" alt="The wedding venue" loading="lazy"></div>
+  <div class="venue-veil"></div>
+  <div class="venue-card" data-reveal>
+    <p class="kicker">Where we say forever</p>
+    <h2 class="sect-title">The Royal Courtyard</h2>
+    <svg class="orn" viewBox="0 0 240 24" width="200" height="24" aria-hidden="true"><use href="#orn"/></svg>
+    <p class="venue-addr">Amber Heights, Civil Lines<br>Jaipur, Rajasthan 302006, India</p>
+    <ul class="venue-notes">
+      <li><b>Ceremony</b><span>6:00 PM &mdash; The Grand Mandap</span></li>
+      <li><b>Reception</b><span>Follows &mdash; The Terrace Ballroom</span></li>
+      <li><b>Valet</b><span>Complimentary, from 5:00 PM</span></li>
+    </ul>
+    <a class="btn-gold" href="https://www.google.com/maps/search/?api=1&query=Rambagh+Palace+Jaipur" target="_blank" rel="noopener"><span>Get Directions</span></a>
+  </div>
+</section>
+
+<!-- ══════════════════ RSVP ══════════════════ -->
+<section class="rsvp" id="rsvp">
+  <div class="inner">
+    <div class="rsvp-intro" data-reveal>
+      <p class="kicker">Kindly respond by 30 November</p>
+      <h2 class="sect-title">Will You Join Us?</h2>
+      <svg class="orn" viewBox="0 0 240 24" width="220" height="24" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="rsvp-copy">Your presence would make our celebration complete. Do let us know if we may expect you, and how many hearts will be travelling with yours.</p>
+      <div class="rsvp-img"><img src="images/details.jpg" alt="Wedding details" loading="lazy"></div>
+    </div>
+
+    <div class="rsvp-wrap" data-reveal>
+      <form class="rsvp-form" id="rsvpForm" novalidate>
+        <div class="field">
+          <input type="text" id="fName" name="name" placeholder=" " required autocomplete="name">
+          <label for="fName">Full Name</label>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <input type="email" id="fEmail" name="email" placeholder=" " required autocomplete="email">
+            <label for="fEmail">Email</label>
+          </div>
+          <div class="field">
+            <input type="tel" id="fPhone" name="phone" placeholder=" " autocomplete="tel">
+            <label for="fPhone">Phone</label>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <select id="fGuests" name="guests">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+            <label for="fGuests" class="static">Number of Guests</label>
+          </div>
+          <div class="field">
+            <select id="fEvents" name="events">
+              <option>All five celebrations</option>
+              <option>Wedding only</option>
+              <option>Reception only</option>
+              <option selected>Wedding &amp; Reception</option>
+            </select>
+            <label for="fEvents" class="static">Attending</label>
+          </div>
+        </div>
+        <fieldset class="attend">
+          <legend>Will you attend?</legend>
+          <label class="radio"><input type="radio" name="attend" value="yes" checked><span>Joyfully accepts</span></label>
+          <label class="radio"><input type="radio" name="attend" value="no"><span>Regretfully declines</span></label>
+        </fieldset>
+        <div class="field area">
+          <textarea id="fMsg" name="message" rows="3" placeholder=" "></textarea>
+          <label for="fMsg">A blessing for the couple</label>
+        </div>
+        <button class="btn-gold full" type="submit"><span>Send RSVP</span></button>
+        <p class="form-err" id="formErr" role="alert"></p>
+      </form>
+
+      <div class="rsvp-success" id="rsvpSuccess" hidden>
+        <svg class="check" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M24 41 l11 11 l21 -24"/></svg>
+        <h3 class="script">Thank you!</h3>
+        <p id="successMsg">Your RSVP has been recorded. We can&rsquo;t wait to celebrate with you.</p>
+        <button class="btn-ghost" id="editRsvp" type="button"><span>Change my response</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="footer">
+  <div class="foot-mono">A<span>&amp;</span>D</div>
+  <p class="foot-line script">With love, and a lifetime of gratitude</p>
+  <svg class="orn" viewBox="0 0 240 24" width="200" height="24" aria-hidden="true"><use href="#orn"/></svg>
+  <p class="foot-date">12 &middot; 12 &middot; 2026 &mdash; Jaipur</p>
+  <p class="foot-fine">Aarav &amp; Diya request the honour of your presence.</p>
+</footer>
+
+<!-- ══════════════════ LIGHTBOX ══════════════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">&#10005;</button>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+  <figure class="lb-figure">
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-nav next" id="lbNext" aria-label="Next image">&#8250;</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.157.0/build/three.min.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
